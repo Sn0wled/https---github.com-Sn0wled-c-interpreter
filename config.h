@@ -1,0 +1,2 @@
+#define SD_TABLE_SIZE 256
+#define SYNTA_STR_LEN 255
